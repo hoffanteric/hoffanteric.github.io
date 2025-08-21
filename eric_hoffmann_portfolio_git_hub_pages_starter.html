@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Eric Hoffmann — Portfolio</title>
+  <meta name="description" content="Portfolio of Eric Hoffmann — Projects in modding, software, and tech." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg:#0b0c10; --card:#111317; --muted:#a7b0c0; --text:#e6ecf3; --accent:#f97316; --accent-2:#7dd3fc;
+      --radius:18px; --shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+    * {box-sizing:border-box}
+    html,body {margin:0; padding:0; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif; background:radial-gradient(1200px 800px at 20% 0%, #0f1117, #0b0c10); color:var(--text)}
+    a {color:var(--accent); text-decoration:none}
+    a:hover {text-decoration:underline}
+    .wrap {max-width:980px; margin:40px auto; padding:0 20px}
+    header {display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:28px}
+    .brand {display:flex; align-items:center; gap:14px}
+    .logo {width:44px; height:44px; border-radius:50%; background:linear-gradient(135deg,var(--accent),var(--accent-2)); box-shadow:var(--shadow)}
+    h1 {font-size:28px; margin:0}
+    .tag {color:var(--muted); font-size:14px}
+    .links {display:flex; gap:12px; flex-wrap:wrap}
+    .btn {display:inline-flex; align-items:center; gap:8px; padding:10px 14px; background:var(--card); border:1px solid #1d2430; border-radius:12px; color:var(--text); box-shadow:var(--shadow)}
+    .btn:hover {border-color:#2b3446}
+    .hero {padding:24px; background:linear-gradient(180deg, rgba(249,115,22,0.08), rgba(125,211,252,0.06)); border:1px solid #1f2937; border-radius:var(--radius); box-shadow:var(--shadow); margin-bottom:24px}
+    .hero h2 {margin:0 0 8px 0; font-size:24px}
+    .hero p {margin:0; color:var(--muted)}
+    .grid {display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px}
+    .card {background:var(--card); border:1px solid #1d2430; border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow); display:flex; flex-direction:column}
+    .thumb {aspect-ratio:16/9; background:#0d0f14; display:flex; align-items:center; justify-content:center}
+    .thumb img {width:100%; height:100%; object-fit:cover}
+    .card-body {padding:16px}
+    .chip {display:inline-block; font-size:12px; color:#b6c2d6; border:1px solid #223049; padding:4px 8px; border-radius:999px; margin-right:6px}
+    .card h3 {margin:8px 0 8px; font-size:18px}
+    .muted {color:var(--muted); font-size:14px}
+    .meta {display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin-top:12px}
+    .meta .dot {width:6px; height:6px; border-radius:50%; background:#334155}
+    footer {opacity:.75; font-size:13px; margin:26px 0 60px}
+    .two {display:grid; grid-template-columns:1.1fr .9fr; gap:20px}
+    @media (max-width: 860px){ .two {grid-template-columns:1fr} }
+    /* Print-friendly */
+    @media print { .btn,.links {display:none} body {background:#fff; color:#000} .hero {border:1px solid #ccc; background:#f9f9f9} .card{border:1px solid #ddd; box-shadow:none} }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>Eric Hoffmann</h1>
+          <div class="tag">Math + CS @ Boston University · Mods · Software · Design</div>
+        </div>
+      </div>
+      <div class="links">
+        <a class="btn" href="#" id="resumeLink">Resume (PDF)</a>
+        <a class="btn" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="mailto:eric@example.com">Contact</a>
+      </div>
+    </header>
+
+    <section class="hero two">
+      <div>
+        <h2>Hi — I build things.</h2>
+        <p>Game modding, small tools, and web projects. I like shipping, iterating fast, and learning in public. Below are a few highlights.</p>
+      </div>
+      <div>
+        <p class="muted"><strong>How this page is built:</strong> vanilla HTML/CSS, deployable on GitHub Pages. Edit this file to update content. Screenshots live in <code>/assets</code>.</p>
+        <p class="muted">Tip: keep descriptions measurable (downloads, stars, users) and list concrete skills (Photoshop, IWTE, DDS compression, scripting, Git).</p>
+      </div>
+    </section>
+
+    <h2 style="margin:18px 0">Projects</h2>
+    <div class="grid">
+      <!-- Project 1: Rome Recolored -->
+      <article class="card">
+        <div class="thumb">
+          <!-- Replace with your own image at /assets/rome-recolored-cover.jpg -->
+          <img src="assets/rome-recolored-cover.jpg" alt="Rome Recolored — before/after" onerror="this.outerHTML='\n<div class=\'muted\' style=\'padding:20px\'>Add an image at <code>/assets/rome-recolored-cover.jpg</code> to show a banner here.</div>'">
+        </div>
+        <div class="card-body">
+          <span class="chip">Game Mod</span>
+          <span class="chip">Photoshop</span>
+          <span class="chip">IWTE / .cas</span>
+          <h3>Rome Recolored — Rome: Total War Remastered</h3>
+          <p class="muted">Overhauled Roman faction palettes for clearer battlefield readability and a more Roman feel (Brutii → vibrant orange, Scipii → reddish-pink, Julii/Senate darkened). Packaged and shipped on Steam Workshop.</p>
+          <div class="meta">
+            <a class="btn" href="YOUR_STEAM_WORKSHOP_LINK" target="_blank" rel="noopener">View on Steam</a>
+            <div class="dot"></div>
+            <a class="btn" href="https://github.com/yourusername/rome-recolored" target="_blank" rel="noopener">View Source</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Example Project 2 (placeholder) -->
+      <article class="card">
+        <div class="thumb"></div>
+        <div class="card-body">
+          <span class="chip">Python</span>
+          <span class="chip">CLI</span>
+          <h3>Workout Tracker (MVP)</h3>
+          <p class="muted">A command-line workout tracker with presets, rest timers, and historical performance recall. JSON-based storage, aiming for a future web/mobile UI.</p>
+          <div class="meta">
+            <a class="btn" href="https://github.com/yourusername/workout-tracker" target="_blank" rel="noopener">Code</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Example Project 3 (placeholder) -->
+      <article class="card">
+        <div class="thumb"></div>
+        <div class="card-body">
+          <span class="chip">Web</span>
+          <span class="chip">JS</span>
+          <h3>Small Web Tool</h3>
+          <p class="muted">Describe another project here. Keep it short and outcome-focused.</p>
+          <div class="meta">
+            <a class="btn" href="https://github.com/yourusername/small-web-tool" target="_blank" rel="noopener">Code</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <footer>
+      © <span id="y"></span> Eric Hoffmann. Built with HTML/CSS. Deployed on GitHub Pages.
+    </footer>
+  </div>
+
+  <script>
+    // Set current year
+    document.getElementById('y').textContent = new Date().getFullYear();
+    // Optional: swap in your resume link
+    // document.getElementById('resumeLink').href = 'resume.pdf';
+  </script>
+</body>
+</html>
